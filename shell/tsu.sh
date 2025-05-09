@@ -301,7 +301,7 @@ if [[ -z "$SKIP_SBIN" && "$(/sbin/su -v)" == *"MAGISKSU" ]]; then
 	else
 		su_cmdline="PATH=$BB_MAGISK env -i $ENV_BUILT $STARTUP_SCRIPT"
 	fi
-	su_args+=("-c")
+	su_args+=("-ic")
 	exec "${su_args[@]}" "${su_cmdline}"
 	##### ----- END MAGISKSU
 else
